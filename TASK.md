@@ -23,7 +23,7 @@
 Перед початком команда повинна:
 
 - обрати Team Lead;
-- створити командний репозиторій зі [стартового шаблону](https://github.com/goitacademy/js-blended-starter-mod-9-10);
+- створити командний репозиторій зі [стартового шаблону](https://github.com/OleksandraStepanova/js-blended-starter-mod-9-10/);
 - налаштувати GitHub Actions і GitHub Pages;
 - додати всіх учасників як Collaborators;
 - клонувати репозиторій на кожен комп’ютер;
